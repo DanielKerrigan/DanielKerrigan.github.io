@@ -1,6 +1,9 @@
 <script lang="ts">
-	import Header from '$lib/Header.svelte';
 	import '../app.css';
+	import Header from '#lib/Header.svelte';
+	import type { LayoutProps } from './$types';
+
+	let { children }: LayoutProps = $props();
 </script>
 
 <svelte:head>
@@ -13,7 +16,7 @@
 	</header>
 
 	<main>
-		<slot />
+		{@render children()}
 	</main>
 </div>
 

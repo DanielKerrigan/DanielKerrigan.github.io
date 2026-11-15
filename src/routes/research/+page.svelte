@@ -7,15 +7,15 @@
 
 <section>
 	<div>
-		<h4>SAEfarer: Exploring Text Classification Models with Sparse Autoencoders</h4>
+		<h4>Exploring Text Classification Models with Sparse Autoencoders</h4>
 		<div>Daniel Kerrigan, Brian Barr, and Enrico Bertini</div>
 		<div>
-			<span class="venue">New England Mechanistic Interpretability Workshop</span>, 2025
+			<span class="venue">IEEE VIS</span>, 2026
 		</div>
 		<div>
 			<ul class="horizontal-list">
 				<li>
-					<a href="https://files.dankerrigan.me/kerrigan2025saefarer.pdf">Preprint</a>
+					<a href="https://arxiv.org/abs/2609.21142">Preprint</a>
 				</li>
 				<li><a href="https://github.com/DanielKerrigan/saefarer">GitHub</a></li>
 			</ul>
